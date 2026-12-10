@@ -24,30 +24,53 @@ The inserted elements update with changes to the original design
 Select the objects to modify then specify the distance or angle. Use set pivot to reposition the manipulator
 
 ## PROCEDURE:
-### STEP 1: 
- Identifying the given model.
+ 1. Open Autodesk Fusion 360 and select File → New Design to create a new design.
 
-### STEP 2: Importing the components.
-Firstly, we import all the necessary parts into the assembly project. Here, we use Finger, gear linkage, Secondary Linkage, Base. For, Importing the components into the project, we use the insert derive option in the Insert>Insert Derive.
+2. Navigate to the Document Settings in the Browser panel and set the units to millimetres (mm).
 
-### STEP 3: 
-We place the base model onto the X-Y plane.
+3. Select the XY plane and click on Create Sketch to begin designing the chair seat.
 
-### STEP 4: Aligning the components
-Then we align the imported, Gear linkage model, in its respective slot of the base.
-For aligning the component onto the base, we use the align option, available in Modify>Align.
-For aligning the component onto the base, we first select the “from” coordinates then we select the “To” coordinates in the given base model. At first, the model might not align properly, so, we use the flip option to bring the component to the desired position.
+4. Choose the Center Rectangle tool and draw a square of suitable dimensions, approximately 400 mm × 400 mm.
 
-### STEP 5: 
-We follow the same steps for aligning the components onto their respective      slots on the base component.
+5. Click Finish Sketch and select the rectangular profile. Use the Extrude (E) command to give the seat a thickness of 25 mm.
 
-### Note: 
-If the components do not fit properly into the slots, it can be moved into the slot using the Move option.
+6. Create a new component named Front Leg using the Browser panel. Select the bottom face of the seat and create a new sketch.
 
+7. Use the Rectangle tool to draw a 40 mm × 40 mm square at the front-left corner of the seat. Finish the sketch and extrude the profile downward by approximately 425 mm.
+
+8. Repeat the same procedure to create the second front leg at the opposite front corner of the seat.
+
+9. Create a new component named Rear Leg and start a sketch on the bottom face of the seat.
+
+10. Draw a 40 mm × 40 mm rectangle at the rear-left corner of the seat. Finish the sketch and extrude it downward by approximately 425 mm.
+
+11. Extend the rear support upward from the seat by approximately 400 mm to form the backrest support. Repeat the same procedure for the opposite rear corner.
+
+12. Create a new component for the upper horizontal backrest support. Select a suitable vertical plane and create a rectangular sketch between the two rear supports.
+
+13. Draw a rectangle of approximately 300 mm × 40 mm and finish the sketch. Use the Extrude command to provide the required thickness of 30 mm.
+
+14. Position the upper backrest support between the two vertical rear supports near their top ends.
+
+15. Create another component for the lower horizontal backrest support. Repeat the sketching and extruding procedure to create a second rectangular bar.
+
+16. Position the lower backrest support between the two rear legs, maintaining a suitable gap between the upper and lower supports.
+
+17. Open the Assemble menu and select the Joint command to connect the individual components.
+
+18. Apply Rigid Joints to connect the seat with the four legs and to attach both horizontal backrest supports to the rear supports.
+
+19. Check the alignment and positioning of all components to ensure that the chair structure is properly assembled.
+
+20. Use the Fillet command to slightly round the sharp edges of the seat and other components wherever required.
+
+21. Apply a suitable wooden appearance using the Appearance tool to improve the visual presentation of the chair.
 ## INPUT: 
-![image](https://user-images.githubusercontent.com/113594316/199641859-1ebade5e-7bb4-4047-aa4b-89ae1d934ba0.png)
+<img width="1090" height="772" alt="Screenshot 2026-12-07 075913" src="https://github.com/user-attachments/assets/ff809f3c-b0e3-42a6-a61b-d8e873102064" />
+
 
 ## OUTPUT:
+<img width="1915" height="948" alt="Screenshot 2026-12-07 075112" src="https://github.com/user-attachments/assets/d79288a8-adcd-4b08-8b96-603b44a86d7d" />
 
 ## RESULT:
 Thus, a design of various parts of a mechanical component and assemble it using a bottom-up approach in orthographic view has been done
